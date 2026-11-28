@@ -11,14 +11,16 @@ thiết bị và xuất phiếu yêu cầu báo giá (CSV / In-PDF / Word).
 
 ## Dữ liệu
 
-`data.js` (hằng `DATABASE.sources`): 6 dòng sản phẩm, 122 model:
+`data.js` (hằng `DATABASE.sources`): 8 dòng sản phẩm, 160 model:
 
 - Dàn ngưng bằng hơi kiểu phức hợp lưu ZHX — thị trường quốc tế — 19 model (catalogue tr. 25)
 - Dàn ngưng bằng hơi kiểu phức hợp lưu ZHX — thị trường Trung Quốc — 21 model (tr. 26)
 - Dàn ngưng bằng hơi kiểu ngược dòng ZNX — thị trường quốc tế — 21 model (tr. 27)
 - Dàn ngưng bằng hơi kiểu ngược dòng ZNX — thị trường Trung Quốc — 21 model (tr. 28)
-- Tháp giải nhiệt khép kín kiểu phức hợp lưu BHX (Heng An) — 19 model
-- Tháp giải nhiệt khép kín kiểu ngược dòng BNX (Heng An) — 21 model
+- Tháp giải nhiệt khép kín BHX — thị trường quốc tế — 19 model (tr. 11)
+- Tháp giải nhiệt khép kín BHX — thị trường Trung Quốc — 18 model (tr. 12)
+- Tháp giải nhiệt khép kín BNX — thị trường quốc tế — 21 model (tr. 15)
+- Tháp giải nhiệt khép kín BNX — thị trường Trung Quốc — 20 model (tr. 16)
 
 Nguồn: `HengAnCoolingCompanyProductsCatalogs.pdf` (Drive: `Nasa QTDN/20_ThamKhao/03_MauThietKe_TinhToan/01_LanhCongNghiep/01_Irs/`).
 Các báo giá Heng An gửi về Việt Nam (ZHX-700, 800, 980, 1100, 1680) dùng bảng **quốc tế**.
