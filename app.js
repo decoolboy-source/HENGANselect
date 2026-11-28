@@ -1,4 +1,4 @@
-const BUILD_VERSION = "2026-11-27.1";
+const BUILD_VERSION = "2026-11-28.1";
 
 const LS_KEYS = { lang: "HENGANselect:lang", quoteList: "HENGANselect:quoteList", quoteProjectInfo: "HENGANselect:quoteProjectInfo" };
 /* [HENGANselect] localStorage dùng chung origin với các PWA khác: mọi khóa của app này có tiền tố "HENGANselect:". */
