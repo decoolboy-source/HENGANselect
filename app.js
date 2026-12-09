@@ -1,4 +1,4 @@
-const BUILD_VERSION = "2026-11-28.2";
+const BUILD_VERSION = "2026-12-09.1";
 
 const LS_KEYS = { lang: "HENGANselect:lang", quoteList: "HENGANselect:quoteList", quoteProjectInfo: "HENGANselect:quoteProjectInfo" };
 /* [HENGANselect] localStorage dùng chung origin với các PWA khác: mọi khóa của app này có tiền tố "HENGANselect:". */
@@ -102,7 +102,7 @@ const STR = {
   statLines:     { vi: "Dòng sản phẩm", en: "Product lines" },
   statModels:    { vi: "Model", en: "Models" },
   equipList:     { vi: "Danh mục thiết bị", en: "Equipment list" },
-  navHome:       { vi: "Trang chủ", en: "Home" },
+  navHome:       { vi: "Tra cứu", en: "Lookup" },
   navReport:     { vi: "Báo cáo", en: "Report" },
   kindCondenser: { vi: "Dàn ngưng", en: "Condenser" },
   kindTower:     { vi: "Tháp giải nhiệt", en: "Cooling tower" },
