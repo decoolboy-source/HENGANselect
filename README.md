@@ -64,8 +64,8 @@ Repo GitHub `decoolboy-source/HENGANselect`, GitHub Pages từ nhánh `main`, th
 App chạy tại `/HENGANselect/` chung origin với site chính và các app khác, nên:
 
 - Service worker đăng ký tương đối `./sw.js`, scope `./`.
-- Cache tên `HENGANselect-v<số>`; khi kích hoạt chỉ xoá cache có tiền tố này.
-- Khoá localStorage có tiền tố `HENGANselect:`.
+- Cache tên `HENGANselect-v<số>`; khi kích hoạt chỉ xóa cache có tiền tố này.
+- Khóa localStorage có tiền tố `HENGANselect:`.
 - File xuất dữ liệu `HENGANselect_YYYYMMDD.json` (`app: "HENGANselect"`, `schemaVersion: 1`).
 
 Cập nhật: sửa code/dữ liệu, tăng `CACHE_NAME` trong `sw.js` và `BUILD_VERSION` trong
@@ -85,5 +85,5 @@ Màu chủ đạo xanh chung cho mọi công cụ (màu nhóm giải nhiệt ch�
 
 ### 2026-11-26.1 — bản đầu `HENGANselect-v1`
 
-Tách từ ECselect: chỉ dữ liệu Heng An Cooling; khoá lưu trữ, cache,
+Tách từ ECselect: chỉ dữ liệu Heng An Cooling; khóa lưu trữ, cache,
 file xuất dữ liệu dùng tiền tố `HENGANselect`.
