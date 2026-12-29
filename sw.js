@@ -1,10 +1,9 @@
 // Cache Storage dùng chung cả origin decoolboy-source.github.io: chỉ xóa cache của chính app này.
 const CACHE_PREFIX = "HENGANselect-";
-const CACHE_NAME = CACHE_PREFIX + "v9";
+const CACHE_NAME = CACHE_PREFIX + "v10";
 const CORE_ASSETS = [
   "./",
   "./index.html",
-  "./pro-suite.css",
   "./nasa-ui.css",
   "./nasa-ui.js",
   "./fonts/bvp-vi-400.woff2",
